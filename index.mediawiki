@@ -117,6 +117,7 @@
 *(en) Radioactive @Home http://radioactiveathome.org/images/Schemat.png
 *(en) GM Tube Theory http://www.centronic.co.uk/downloads/Geiger_Tube_theory.pdf
 *(en) GM schematic (CW) http://airvariable.asablo.jp/blog/img/2011/08/24/19d060.png
+*(en) New Design Simple Radiation Detector DIY Kit http://diy-laboratory.blogspot.co.il/2013/04/new-design-simple-radiation-detector.html
 
 === GM tube specs ===
 *(en) Some response graphs http://www.aw-el.com/tubegrap.htm
