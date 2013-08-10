@@ -101,12 +101,13 @@
 * Pulse processing and Analyses http://www.dnp.fmph.uniba.sk/~kollar/je_w/el2.htm
 
 == GM counters ==
-* Herbert Friedman, ''Geiger Counter Tubes'', [[Media:geiger_friedman_1949.pdf]]
-* IEEE Standard Test Procedures and Basis for Geiger-Mueller Counters, [[Media:Geiger_test_proc.pdf]]
+* Herbert Friedman, ''Geiger Counter Tubes'' http://www.clarisonus.com/Archives/Radiology/Friedman%201949%20Geiger%20Counter%20Tubes.pdf
+* IEEE Standard Test Procedures and Basis for Geiger-Mueller Counters http://www.inin.gob.mx/mini_sitios/documentos/mrni-501d0.pdf
 * Joe Jaffe, Dan Sythe, Steve Weiss, ''Radiation Monitor'', [[Media:radiation_monitoring_dan.pdf]]
-* Pavel Degtiarenko and Vladimir Popov, ''New Techniques of Low Level Environmental Radiation Monitoring at JLab'', [[Media:new_pavel_2010.pdf]]
+* Pavel Degtiarenko and Vladimir Popov, ''New Techniques of Low Level Environmental Radiation Monitoring at JLab'' http://www.jlab.org/accel/RadCon/RCGnotes/ANIMMA_188a_Rev2.pdf
 * Vladimir Popov, Pavel Degtiarenko, ''Precision Environmental Radiation Monitoring System'', [[Media:precision_popov_2009.pdf]]
 * C.J. Sullivan, S.E. Garner, M. Lombardi, K.B. Butterfield, M.A. Smith-Nelson, ''Evaluation of Key Detector Parameters for Isotope Identification'', [[Media:evaluation_sullivan_2007.pdf]]
+Tom Burr and Michael ''Hamada Radio-Isotope Identification Algorithms for NaI γ Spectra'' http://www.mdpi.com/1999-4893/2/1/339/pdf?y=1
 *(en) Types of G-M counters http://www.albert-cordova.com/Cdv700/geiger-counters.htm
 *(en) A product manual, has good background info on radiation http://www.nit-as.no/assets/Haandboeker/sensorer/engelsk/Geiger%20muller.pdf
 *(en) DIY G-M counter by Yasuyuki ONODERA http://einstlab.web.fc2.com/geigerE/GeigerE2.pdf
