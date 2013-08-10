@@ -1,11 +1,3 @@
-Kalin KOZHUHAROV
-
-* http://gamma.tar.bz/
-* http://thinrope.net/
-* http://twitter.com/thinrope
-
-----
-
 = FMTEYEWTK Radiaiton =
 * Disclaimer
 ** This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL)!
