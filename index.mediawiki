@@ -96,18 +96,16 @@
 * A Practical Guide to Successful Alpha Spectroscopy http://www.canberra.com/literature/953.asp
 * Detection of Charged Particles with Si detectors http://www.physics.nus.edu.sg/~L3000/Level3manuals/silicon.pdf
 
-== Signal processing ==
-* Radiation Detectors and Signal Processing http://www-physics.lbl.gov/~spieler/Heidelberg_Notes/index.html
-* Pulse processing and Analyses http://www.dnp.fmph.uniba.sk/~kollar/je_w/el2.htm
+== Gamma spectroscopy ==
+* C.J. Sullivan, S.E. Garner, M. Lombardi, K.B. Butterfield, M.A. Smith-Nelson, ''Evaluation of Key Detector Parameters for Isotope Identification'', [[Media:evaluation_sullivan_2007.pdf]]
+* Tom Burr and Michael ''Hamada Radio-Isotope Identification Algorithms for NaI γ Spectra'' http://www.mdpi.com/1999-4893/2/1/339/pdf?y=1
 
 == GM counters ==
-* Herbert Friedman, ''Geiger Counter Tubes'' http://www.clarisonus.com/Archives/Radiology/Friedman%201949%20Geiger%20Counter%20Tubes.pdf
-* IEEE Standard Test Procedures and Basis for Geiger-Mueller Counters http://www.inin.gob.mx/mini_sitios/documentos/mrni-501d0.pdf
-* Joe Jaffe, Dan Sythe, Steve Weiss, ''Radiation Monitor'', [[Media:radiation_monitoring_dan.pdf]]
-* Pavel Degtiarenko and Vladimir Popov, ''New Techniques of Low Level Environmental Radiation Monitoring at JLab'' http://www.jlab.org/accel/RadCon/RCGnotes/ANIMMA_188a_Rev2.pdf
+*(en) Herbert Friedman, ''Geiger Counter Tubes'' http://www.clarisonus.com/Archives/Radiology/Friedman%201949%20Geiger%20Counter%20Tubes.pdf
+*(en) IEEE Standard Test Procedures and Basis for Geiger-Mueller Counters http://www.inin.gob.mx/mini_sitios/documentos/mrni-501d0.pdf
+*(en) Joe Jaffe, Dan Sythe, Steve Weiss, ''Radiation Monitor'', [[Media:radiation_monitoring_dan.pdf]]
+*(en) Pavel Degtiarenko and Vladimir Popov, ''New Techniques of Low Level Environmental Radiation Monitoring at JLab'' http://www.jlab.org/accel/RadCon/RCGnotes/ANIMMA_188a_Rev2.pdf
 * Vladimir Popov, Pavel Degtiarenko, ''Precision Environmental Radiation Monitoring System'', [[Media:precision_popov_2009.pdf]]
-* C.J. Sullivan, S.E. Garner, M. Lombardi, K.B. Butterfield, M.A. Smith-Nelson, ''Evaluation of Key Detector Parameters for Isotope Identification'', [[Media:evaluation_sullivan_2007.pdf]]
-Tom Burr and Michael ''Hamada Radio-Isotope Identification Algorithms for NaI γ Spectra'' http://www.mdpi.com/1999-4893/2/1/339/pdf?y=1
 *(en) Types of G-M counters http://www.albert-cordova.com/Cdv700/geiger-counters.htm
 *(en) A product manual, has good background info on radiation http://www.nit-as.no/assets/Haandboeker/sensorer/engelsk/Geiger%20muller.pdf
 *(en) DIY G-M counter by Yasuyuki ONODERA http://einstlab.web.fc2.com/geigerE/GeigerE2.pdf
@@ -182,15 +180,20 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 *(en) The use of CdTe diode detectors vs. CZT http://www.amptek.com/cdte.html
 
 == PMT/scintillators ==
-
+*(ja) シンチレータ方式γ線スペクトロメータで遊ぼう http://www.utsunomia.com/y.utsunomia/spectrometer/spectrometer.html
 === CsI-based probes ===
 *(ja) ベクモニ用ガンマ線検出器 http://doku.bimyo.jp/benikumo/index.html
 *(ja) 秋月CsIシンチレータとS6775 http://doku.bimyo.jp/preamp/index.html
 *(ja) CsIシンチレータ式ガンマ線測定器作り http://okinamamono.ti-da.net/e3830865.html
 
+== Signal processing ==
+* Radiation Detectors and Signal Processing http://www-physics.lbl.gov/~spieler/Heidelberg_Notes/index.html
+* Pulse processing and Analyses http://www.dnp.fmph.uniba.sk/~kollar/je_w/el2.htm
+
 === DIY MCA ===
 * DSO Nano v2 http://www.seeedstudio.com/wiki/index.php?title=DSO_Nano_v2
-* Gamma Grapher v2 firmware http://sourceforge.net/projects/gammagrapherv2/
+* Gamma Grapher v2 firmware (original, dead) http://sourceforge.net/projects/gammagrapherv2/
+* Nano MCA https://github.com/thinrope/Nano_MCA
 
 === manufacturers ===
 * Scionix http://www.scionix.nl/detectors.htm
@@ -200,6 +203,11 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 *(ja) Berthold LB-2045 https://www.berthold.com/en/rp/product/lb-2045-gamma-spectrometer
 *(en) ATOMTEX AT1320A http://www.atomtex.com/en/products/activity-monitors/at1320a-gamma-activity-monitor
 *(ja) DIY system http://space.geocities.jp/sc3xpgs/gs1100a/first.html
+*(en) iMetry MCA/probe http://www.seeedstudio.com/wiki/IMetry_en
+*(en) GR1-Gamma Ray Spectrometer (1cm^3 CZT) http://www.kromek.com/products_gr1spectrometer.asp
+*(ja) CsI (1cm-^3 .. 1"^3) + S6775 + PS/preamp, USB probes http://www.superoceanlight.com/index.html
+*(ja) チャッピー http://ameblo.jp/chappy-diy/theme-10048313561.html
+
 
 === MISC ===
 *(en) Remote Atmospheric Monitor System for Analysis of Level of Radiation Contamination (R.A.M.S.A.L.) http://www.vff-marenostrum.org/Ramsal/DETECTORS.html
@@ -274,4 +282,8 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 
 == Low power ==
 * Arduino low power http://www.gammon.com.au/forum/?id=11497
+*(en) AVR picoPower design examples http://www.atmel.com/technologies/lowpower/design_examples.aspx
 * pushbtn http://electronics.stackexchange.com/questions/31794/implement-microcontroller-power-switch-and-re-use-the-button-for-other-features
+
+== Low noise ==
+*(ja) よく分かる実用ノイズ対策技術 http://www.miyazaki-gijutsu.com/series2/noise092.html
