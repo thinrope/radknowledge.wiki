@@ -92,9 +92,16 @@
 
 = Radiation detector systems=
 
+== Tutorials ==
+*(ja) 放射線量計を作ろう http://www.utsunomia.com/y.utsunomia/geiger.html
+*(ja) シンチレータ方式γ線スペクトロメータで遊ぼう http://www.utsunomia.com/y.utsunomia/spectrometer/spectrometer.html
+
 == Alpha spectroscopy ==
 * A Practical Guide to Successful Alpha Spectroscopy http://www.canberra.com/literature/953.asp
 * Detection of Charged Particles with Si detectors http://www.physics.nus.edu.sg/~L3000/Level3manuals/silicon.pdf
+
+== Beta spectroscopy ==
+? Geo's bendatron
 
 == Gamma spectroscopy ==
 * C.J. Sullivan, S.E. Garner, M. Lombardi, K.B. Butterfield, M.A. Smith-Nelson, ''Evaluation of Key Detector Parameters for Isotope Identification'', [[Media:evaluation_sullivan_2007.pdf]]
@@ -178,9 +185,11 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 *(en) Photodiode Gamma Ray Detector http://www.vk2zay.net/article/265
 *(en) Scintillation Detector Applications using Si Diodes http://www.carroll-ramsey.com/scintillatorapps.htm
 *(en) The use of CdTe diode detectors vs. CZT http://www.amptek.com/cdte.html
+*(en) Photodiode/opamp detector http://aitendo3.sakura.ne.jp/aitendo_data/product_img/sensor/radiationmonitor/wideband.pdf
+*(ja) (may not be working) http://www.aitendo.com/product/3977
 
 == PMT/scintillators ==
-*(ja) シンチレータ方式γ線スペクトロメータで遊ぼう http://www.utsunomia.com/y.utsunomia/spectrometer/spectrometer.html
+
 === CsI-based probes ===
 *(ja) ベクモニ用ガンマ線検出器 http://doku.bimyo.jp/benikumo/index.html
 *(ja) 秋月CsIシンチレータとS6775 http://doku.bimyo.jp/preamp/index.html
@@ -207,7 +216,7 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 *(en) GR1-Gamma Ray Spectrometer (1cm^3 CZT) http://www.kromek.com/products_gr1spectrometer.asp
 *(ja) CsI (1cm-^3 .. 1"^3) + S6775 + PS/preamp, USB probes http://www.superoceanlight.com/index.html
 *(ja) チャッピー http://ameblo.jp/chappy-diy/theme-10048313561.html
-
+*(ja) ベクモニ用ガンマ線検出器 http://doku.bimyo.jp/benikumo/index.html
 
 === MISC ===
 *(en) Remote Atmospheric Monitor System for Analysis of Level of Radiation Contamination (R.A.M.S.A.L.) http://www.vff-marenostrum.org/Ramsal/DETECTORS.html
@@ -217,8 +226,9 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 * Theremino MCA http://www.theremino.com/blog/gamma-spectrometry
 * mca http://cars9.uchicago.edu/software/epics/mca.html
 * OpenGammaX http://sourceforge.net/projects/opengammax/
-* SPViewer http://www.mikage.to/radiation/spviewer/
-* Cambio https://hekili.ca.sandia.gov/Cambio/
+* (ja) SPViewer http://www.mikage.to/radiation/spviewer/
+* (en) Cambio https://hekili.ca.sandia.gov/Cambio/
+* (ja) ベクモニ2011 http://blog.livedoor.jp/kabuworkman-becqmoni/
 
 = spectrometry shortcuts =
 == Nuclide Data Sheets ==
@@ -287,3 +297,4 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 
 == Low noise ==
 *(ja) よく分かる実用ノイズ対策技術 http://www.miyazaki-gijutsu.com/series2/noise092.html
+*(ja) temperature compensation http://www11.plala.or.jp/jk1hrb/Temp-coeff_PMT/temperature_coeff.htm
