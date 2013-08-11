@@ -106,9 +106,11 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 *(ja) ベクモニ用ガンマ線検出器 http://doku.bimyo.jp/benikumo/index.html
 *(ja) 秋月CsIシンチレータとS6775 http://doku.bimyo.jp/preamp/index.html
 *(ja) CsIシンチレータ式ガンマ線測定器作り http://okinamamono.ti-da.net/e3830865.html
-*(en) iMetry MCA/probe http://www.seeedstudio.com/wiki/IMetry_en
+*(en) iMetry MCA/probe http://www.seeedstudio.com/wiki/IMetry_en http://pico.dreamhosters.com/ImetryDetector.html
 *(ja) CsI (1cm-^3 .. 1"^3) + S6775 + PS/preamp, USB probes http://www.superoceanlight.com/index.html
 *(ja) チャッピー http://ameblo.jp/chappy-diy/theme-10048313561.html
+*(en) Hamamatsu S8550 APD Arrays for High Resolution Scintillator Matrices Readout http://beaune.in2p3.fr/sessions/kapusta.pdf
+*(en) API SD380-23-21-051 specs ($120 @DigiKey) http://www.advancedphotonix.com/ap_products/pdfs/SD380-23-21-051.pdf
 
 === CZT ===
 *(en) GR1-Gamma Ray Spectrometer (1cm^3 CZT) http://www.kromek.com/products_gr1spectrometer.asp
@@ -133,12 +135,15 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 
 === MISC ===
 *(en) Remote Atmospheric Monitor System for Analysis of Level of Radiation Contamination (R.A.M.S.A.L.) http://www.vff-marenostrum.org/Ramsal/DETECTORS.html
+*(ja) Using scintillation fiber for linear assessment http://www.techno-ap.com/img/D-phod.pdf
 
 = software =
 == Spectrometry ==
-* Theremino MCA http://www.theremino.com/blog/gamma-spectrometry
-* mca http://cars9.uchicago.edu/software/epics/mca.html
-* OpenGammaX http://sourceforge.net/projects/opengammax/
+* (en) PRA http://www.physics.usyd.edu.au/~marek/pra/index.html
+* (en,it) Theremino MCA http://www.theremino.com/downloads/radioactivity
+* (en,ja) Geigerbot (iP-ad/hone) https://sites.google.com/site/geigerbot/
+* (en) synApps: EPICS mca module http://cars9.uchicago.edu/software/epics/mca.html
+* (en) OpenGammaX http://sourceforge.net/projects/opengammax/
 * (ja) SPViewer http://www.mikage.to/radiation/spviewer/
 * (en) Cambio https://hekili.ca.sandia.gov/Cambio/
 * (ja) ベクモニ2011 http://blog.livedoor.jp/kabuworkman-becqmoni/
@@ -197,6 +202,9 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 |-
 |}
 
+== Pb shields ==
+*(ja) http://www.sanko-metal-industries.com/product/product.php#list01
+*(ja) http://www.fuijapan.jp/%E6%94%BE%E5%B0%84%E7%B7%9A%E9%81%AE%E8%94%BD%E7%94%A8%E9%89%9B%E6%9D%BF-%E9%89%9B%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF/
 
 = MISC =
 * visible spectra catalog http://chemistry.bd.psu.edu/jircitano/periodic4.html
