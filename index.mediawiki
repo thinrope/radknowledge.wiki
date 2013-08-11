@@ -1,94 +1,6 @@
-= FMTEYEWTK Radiaiton =
+= FMTEYEWTK About Radiaiton... =
 * Disclaimer
-** This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL)!
-** If you don't use a radiation instrument or you haven't build one, this is not for you!
-** Biological effects of radiation will NOT be discussed.
-
-== Measuring radiation theory ==
-# types of radiation
-#*Range of alpha/beta in air/water: http://www.alpharubicon.com/basicnbc/article16radiological71.htm
-# nuclide databases
-#*Nuclide database: http://laraweb.free.fr/
-#*Chart of Nuclides: http://www.nndc.bnl.gov/chart/
-#*DDEP_WG Recommended Data (DDEP): http://www.nucleide.org/DDEP_WG/DDEPdata.htm
-#*Medical Internal Radiation Dose (MIRD): http://www.nndc.bnl.gov/mird/
-#*Spectrum Catalogs: http://www.inl.gov/gammaray/catalogs/catalogs.shtml
-#*List of gammas (t1/3>1d) by energy: http://ie.lbl.gov/toipdf/glist.pdf
-#*8th edition, Table of Isotopes TOI99: http://www.wiley-vch.de/books/info/0-471-35633-6/toi99/toi.htm
-#*RadPro Free Calculator: http://www.radprocalculator.com/Gamma.aspx
-#*X-ray data booklet http://xdb.lbl.gov/
-# units
-#* 1 μCi = 37 kBq; 1 MBq = 27 μCi
-# instruments
-# calibration
-# radiation math
-#* cps -> Bq
-#* shielding
-# medical imaging
-#* The Physical Principles of Medical Imaging, 2nd Ed. http://www.sprawls.org/ppmi2/
-#* The Physical Principles of Medical Imaging, 2nd Ed. (resources) http://www.sprawls.org/resources/
-
-== Practice ==
-# Cheap/DIY GM counter
-# Inspector
-# SAM940
-
-
-= "Perfect" GM counter specs =
-# physical
-#; lightweight
-#: 250g w batt
-#; durable
-#: protection for detector during transport
-#: weatherproof
-#; long battery life
-#: 100h with display off
-#; cheap
-#: $150
-#; RTC
-#: external sync
-#; GPS input
-#: RS232 via USB?
-# detector
-#; sensitive, selectively sensible (α・β・γ)
-#: 2" pancake with physical filters (Al/Pb)?
-#; shielded: no RFI, no X-ray/UV/other issues
-#: no long wires, metalized encasing?
-#: light-tigt/mirror window?
-#; various probes
-#: connector? SMA or BNC
-#; multi channel
-#: at least 2 channels (int + ext. probe)
-# input
-#; buttons / functions
-#: power on/off + reset
-#: display mode
-#: averaging window selection (fast/slow/auto)
-#: channel selector (ext, int, ext+int, ext-int)
-#: light indicator on/off
-#: audio on/off
-# output
-#; instant audio/light out
-#: color LED (green: 1 blink-per-pulse, yellow: 10 bpp, red: 100 bpp)
-#: changing frequency of beep depending on rate
-#; simple display
-#: total counts, average cps, DRE (uSv/h)
-#: all of the above for last window, last min, since reset
-#: all of the above with error/uncertainty
-#: fit on a 3 line LCD?
-#: batt indicator
-#; data interface
-#: digital (square) pulse output
-#: RS232 ascii readout
-#: radio (BT/RFCOMM?)
-#; data storage
-#: micro SD
-#: RRD?
-#: USB storage (guest) interface
-#; data format (ASCII, \t \n)
-#: ISO-8601 for timestamp (with tZ)
-#: dCounts, cps_average
-#: GPS loc
+This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL)! If you don't use a radiation instrument or you haven't build one, this is not for you! Biological effects of radiation will NOT be discussed. (FMTEYEWTK = Far More Than Everything You've Ever Wanted to Know)
 
 = Radiation detector systems=
 
@@ -298,3 +210,84 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 == Low noise ==
 *(ja) よく分かる実用ノイズ対策技術 http://www.miyazaki-gijutsu.com/series2/noise092.html
 *(ja) temperature compensation http://www11.plala.or.jp/jk1hrb/Temp-coeff_PMT/temperature_coeff.htm
+
+= Measuring Radiation: Some Theory =
+# types of radiation
+#*Range of alpha/beta in air/water: http://www.alpharubicon.com/basicnbc/article16radiological71.htm
+# nuclide databases
+#*Nuclide database: http://laraweb.free.fr/
+#*Chart of Nuclides: http://www.nndc.bnl.gov/chart/
+#*DDEP_WG Recommended Data (DDEP): http://www.nucleide.org/DDEP_WG/DDEPdata.htm
+#*Medical Internal Radiation Dose (MIRD): http://www.nndc.bnl.gov/mird/
+#*Spectrum Catalogs: http://www.inl.gov/gammaray/catalogs/catalogs.shtml
+#*List of gammas (t1/3>1d) by energy: http://ie.lbl.gov/toipdf/glist.pdf
+#*8th edition, Table of Isotopes TOI99: http://www.wiley-vch.de/books/info/0-471-35633-6/toi99/toi.htm
+#*RadPro Free Calculator: http://www.radprocalculator.com/Gamma.aspx
+#*X-ray data booklet http://xdb.lbl.gov/
+# units
+#* 1 μCi = 37 kBq; 1 MBq = 27 μCi
+# instruments
+# calibration
+# radiation math
+#* cps -> Bq
+#* shielding
+# medical imaging
+#* The Physical Principles of Medical Imaging, 2nd Ed. http://www.sprawls.org/ppmi2/
+#* The Physical Principles of Medical Imaging, 2nd Ed. (resources) http://www.sprawls.org/resources/
+
+= "Perfect" GM counter specs =
+# physical
+#; lightweight
+#: 250g w batt
+#; durable
+#: protection for detector during transport
+#: weatherproof
+#; long battery life
+#: 100h with display off
+#; cheap
+#: $150
+#; RTC
+#: external sync
+#; GPS input
+#: RS232 via USB?
+# detector
+#; sensitive, selectively sensible (α・β・γ)
+#: 2" pancake with physical filters (Al/Pb)?
+#; shielded: no RFI, no X-ray/UV/other issues
+#: no long wires, metalized encasing?
+#: light-tigt/mirror window?
+#; various probes
+#: connector? SMA or BNC
+#; multi channel
+#: at least 2 channels (int + ext. probe)
+# input
+#; buttons / functions
+#: power on/off + reset
+#: display mode
+#: averaging window selection (fast/slow/auto)
+#: channel selector (ext, int, ext+int, ext-int)
+#: light indicator on/off
+#: audio on/off
+# output
+#; instant audio/light out
+#: color LED (green: 1 blink-per-pulse, yellow: 10 bpp, red: 100 bpp)
+#: changing frequency of beep depending on rate
+#; simple display
+#: total counts, average cps, DRE (uSv/h)
+#: all of the above for last window, last min, since reset
+#: all of the above with error/uncertainty
+#: fit on a 3 line LCD?
+#: batt indicator
+#; data interface
+#: digital (square) pulse output
+#: RS232 ascii readout
+#: radio (BT/RFCOMM?)
+#; data storage
+#: micro SD
+#: RRD?
+#: USB storage (guest) interface
+#; data format (ASCII, \t \n)
+#: ISO-8601 for timestamp (with tZ)
+#: dCounts, cps_average
+#: GPS loc
+
