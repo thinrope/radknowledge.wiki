@@ -16,8 +16,13 @@ This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL
 ? Geo's bendatron
 
 == Gamma spectroscopy ==
+* Gordon Gilmore Practical Gamma-ray Spectroscopy ISBN:9781119964698 http://books.google.co.jp/books?id=S0Dy4hjkmmMC
 * C.J. Sullivan, S.E. Garner, M. Lombardi, K.B. Butterfield, M.A. Smith-Nelson, ''Evaluation of Key Detector Parameters for Isotope Identification'', [[Media:evaluation_sullivan_2007.pdf]]
 * Tom Burr and Michael ''Hamada Radio-Isotope Identification Algorithms for NaI γ Spectra'' http://www.mdpi.com/1999-4893/2/1/339/pdf?y=1
+
+== X-Ray spectroscopy ==
+* former gammaspec.org tutorials http://ns.ph.liv.ac.uk/~ajb/radiometrics/default.htm
+* Passive Nondestructive Assay Manual - PANDA http://www.lanl.gov/orgs/n/n1/panda/
 
 == GM counters ==
 *(en) Herbert Friedman, ''Geiger Counter Tubes'' http://www.clarisonus.com/Archives/Radiology/Friedman%201949%20Geiger%20Counter%20Tubes.pdf
