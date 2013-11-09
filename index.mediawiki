@@ -135,6 +135,7 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 * DSO Nano v2 http://www.seeedstudio.com/wiki/index.php?title=DSO_Nano_v2
 * Gamma Grapher v2 firmware (original, dead) http://sourceforge.net/projects/gammagrapherv2/
 * Nano MCA https://github.com/thinrope/Nano_MCA
+* OpenMCA http://openmca.info/
 
 === manufacturers ===
 * Scionix http://www.scionix.nl/detectors.htm
