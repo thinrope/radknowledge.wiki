@@ -3,6 +3,8 @@
 This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL)! If you don't use a radiation instrument or you haven't build one, this is not for you! Biological effects of radiation will NOT be discussed. (FMTEYEWTK = Far More Than Everything You've Ever Wanted to Know)
 
 = Radiation detector systems=
+== Rad math on-line ==
+*(en) RadPro calculator (website) http://www.radprocalculator.com/
 
 == Tutorials ==
 *(ja) 放射線量計を作ろう http://www.utsunomia.com/y.utsunomia/geiger.html
