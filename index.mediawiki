@@ -44,6 +44,8 @@ This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL
 *(en) GM schematic (CW) http://airvariable.asablo.jp/blog/img/2011/08/24/19d060.png
 *(en) New Design Simple Radiation Detector DIY Kit http://diy-laboratory.blogspot.co.il/2013/04/new-design-simple-radiation-detector.html
 *(en) Global radiation monitoring network http://www.pocketmagic.net/2013/07/global-radiation-monitoring-network/
+*(ja) ガイガーカウンタの部屋 http://pyrite.jp/rwf/RI_ROOM/START.htm
+*(ja) ガイガーカウンターの製作 http://www002.upp.so-net.ne.jp/hard-and-soft/Geiger_counter/Geiger_counter.html
 
 === GM tube specs ===
 *(en) Some response graphs http://www.aw-el.com/tubegrap.htm
