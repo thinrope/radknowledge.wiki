@@ -215,6 +215,7 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 |}
 
 == Pb shields ==
+*(ja) What Safecast has: http://www.oklex.co.jp/products/board.html
 *(ja) http://www.sanko-metal-industries.com/product/product.php#list01
 *(ja) http://www.fuijapan.jp/%E6%94%BE%E5%B0%84%E7%B7%9A%E9%81%AE%E8%94%BD%E7%94%A8%E9%89%9B%E6%9D%BF-%E9%89%9B%E3%83%96%E3%83%AD%E3%83%83%E3%82%AF/
 
