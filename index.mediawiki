@@ -5,7 +5,6 @@ This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL
 = Radiation detector systems=
 == Rad math on-line ==
 *(en) RadPro calculator (website) http://www.radprocalculator.com/
-
 == Tutorials ==
 *(ja) 放射線量計を作ろう http://www.utsunomia.com/y.utsunomia/geiger.html
 *(ja) シンチレータ方式γ線スペクトロメータで遊ぼう http://www.utsunomia.com/y.utsunomia/spectrometer/spectrometer.html
@@ -37,7 +36,7 @@ This is not radiation 101, you'll need a lot of background (at least 1usV/h, LoL
 *(en) DIY G-M counter by Yasuyuki ONODERA http://einstlab.web.fc2.com/geigerE/GeigerE2.pdf
 *(en) An in-depth primer on G-M detectors from Centronic http://www.centronic.co.uk/downloads/Geiger_Tube_theory.pdf
 *(en) GM Tube Info https://sites.google.com/site/diygeigercounter/gm-tubes-supported
-*(en) Universal Geiger Platform http://ea4eoz.ure.es/ugp.html
+*(en) Universal Geiger Platform http://ea4eoz.blogspot.jp/2012/09/ugp-interfacing-geiger-tubes-to.html
 *(en) transformer + 2* 555 http://www.radiolocman.com/shem/schematics.html?di=51856
 *(en) Radioactive @Home http://radioactiveathome.org/images/Schemat.png
 *(en) GM Tube Theory http://www.centronic.co.uk/downloads/Geiger_Tube_theory.pdf
