@@ -174,6 +174,7 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 * Gamma Grapher v2 firmware (original, dead) http://sourceforge.net/projects/gammagrapherv2/
 * Nano MCA https://github.com/thinrope/Nano_MCA
 * OpenMCA http://openmca.info/
+* GeoGamma (HVPS, GPS, MCA, logger) + NaI(Tl) http://www.geogamma.org/
 
 === manufacturers ===
 * Scionix http://www.scionix.nl/detectors.htm
