@@ -143,6 +143,7 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 *(en) The use of CdTe diode detectors vs. CZT http://www.amptek.com/cdte.html
 *(en) Photodiode/opamp detector http://aitendo3.sakura.ne.jp/aitendo_data/product_img/sensor/radiationmonitor/wideband.pdf
 *(ja) (may not be working) http://www.aitendo.com/product/3977
+*(en) A Solid State Photodiode Gamma Radiation Detector http://circuitsalad.com/2012/11/19/a-solid-state-photodiode-gamma-radiation-detector/
 
 == Scintillators (PMT/PD) ==
 
