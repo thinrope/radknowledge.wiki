@@ -200,14 +200,14 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 * Radionuclide Datasheets http://www-ehs.ucsd.edu/rad/radionuclide/radionuclide_datasheets.html
 
 == NaI ==
-*K-40 γ:1461 β:1311,1505			http://www.inl.gov/gammaray/catalogs/nai/pdf/k40.pdf
-*Cs-137 γ:662 β:1176				http://www.inl.gov/gammaray/catalogs/nai/pdf/cs137.pdf
-*Cs-134 γ:605,796,569,802 β:2059		http://www.inl.gov/gammaray/catalogs/nai/pdf/cs134.pdf
-*Co-60 γ:1173,1333				http://www.inl.gov/gammaray/catalogs/nai/pdf/co60.pdf
-*Eu-152m γ:842,963,122,344,1315,1389,970	http://www.inl.gov/gammaray/catalogs/nai/pdf/eu152m.pdf
-*I-131 γ:365,637,284 β:1176			http://www.inl.gov/gammaray/catalogs/nai/pdf/i131.pdf
-*Ba-133	γ:356,81,303,384,277			http://www.inl.gov/gammaray/catalogs/nai/pdf/ba133.pdf
-*Ag-110m γ:658,885,9371384,1505,764,707		http://www.inl.gov/gammaray/catalogs/nai/pdf/ag110m.pdf
+*K-40 γ:1461 β:1311,1505			http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/k40.pdf
+*Cs-137 γ:662 β:1176				http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/cs137.pdf
+*Cs-134 γ:605,796,569,802 β:2059		http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/cs134.pdf
+*Co-60 γ:1173,1333				http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/co60.pdf
+*Eu-152m γ:842,963,122,344,1315,1389,970	http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/eu152m.pdf
+*I-131 γ:365,637,284 β:1176			http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/i131.pdf
+*Ba-133	γ:356,81,303,384,277			http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/ba133.pdf
+*Ag-110m γ:658,885,9371384,1505,764,707		http://www4vip.inl.gov/gammaray/catalogs/nai/pdf/ag110m.pdf
 *Am-241 γ:36,14 α:5485,5443
 *Sr-90 β:546,2280
 *Po-210 α:5408
@@ -276,7 +276,7 @@ NB: СИ42Г has two anodes with common cathode. Anode-2 (on back side) is alway
 #*Chart of Nuclides: http://www.nndc.bnl.gov/chart/
 #*DDEP_WG Recommended Data (DDEP): http://www.nucleide.org/DDEP_WG/DDEPdata.htm
 #*Medical Internal Radiation Dose (MIRD): http://www.nndc.bnl.gov/mird/
-#*Spectrum Catalogs: http://www.inl.gov/gammaray/catalogs/catalogs.shtml
+#*Spectrum Catalogs: http://www4vip.inl.gov/gammaray/catalogs/catalogs.shtml
 #*List of gammas (t1/3>1d) by energy: http://ie.lbl.gov/toipdf/glist.pdf
 #*8th edition, Table of Isotopes TOI99: http://www.wiley-vch.de/books/info/0-471-35633-6/toi99/toi.htm
 #*RadPro Free Calculator: http://www.radprocalculator.com/Gamma.aspx
